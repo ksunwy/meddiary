@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #faf9ff;
+  --card: #ffffff;
+
+  --pink: #ff6bb5;
+  --purple: #8b5cf6;
+
+  --text: #1d1d1f;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family:
+    Inter,
+    system-ui,
+    sans-serif;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
